@@ -1,0 +1,23 @@
+Block,Qty,Part / candidate,Package / footprint,JLCPCB / supplier,Status
+MCU,1,ATmega328PB-AU,TQFP32,C132230 (DLM report 2026-12-03),Inherited candidate; recheck assembly
+Clock,1,YXC X322516MRB4SI 16 MHz CL18pF,3225-4pin,C70562 (DLM report 2026-12-04),Check manufacturer pinout and load network
+Clock,2,27pF candidate,0603,TBD,Calculate for selected crystal
+Power,1,L78M05CDT,TO-252,TBD,Inherited regulator candidate; thermal and reverse-current check
+Power,1,SS14 series rail protection,SMA,TBD,Exact MPN and orientation open
+Power,1,10-pin Eurorack header,2x5 2.54mm,Thonk/Reichelt,Keying and connector footprint open
+Power,TBD,100nF bypass and bulk capacitors,0603/0805/1206,TBD,Values and ratings TBD
+Reset,1,10k pull-up candidate,0603,TBD,Confirm reset/ISP circuit
+ISP,1,AVR ISP 2x3 1.27mm,Header,Thonk/Reichelt,Atmel-ICE adapter fit open
+Buttons,2,Existing arcade momentary NO,THT panel mount,Owner inventory,Measure and identify contacts / LED
+Switch,2,SPDT ON-OFF-ON or equivalent,TBD,Thonk/Reichelt,Part and dimensions open
+Jack,2,Thonkiconn WQP518MA candidate,PJ398SM candidate,Thonk/owner inventory,Confirm exact version and footprint
+Output,2,2.2k series resistor candidate,1206,TBD,Not qualified as protection; compare buffer and clamp
+Output,TBD,Protection and defined reset state,TBD,TBD,Design and verification open
+LED,2,Output state LED,TBD,JLCPCB or Thonk/Reichelt,Exact LED and mounting TBD
+LED,2,LED current resistor,0603,TBD,Calculate for chosen LED
+Button wiring,2,2-pin connector or equivalent,TBD,Thonk/Reichelt,Strain relief and actual stock tabs open
+Link optional,1,THVD1450 candidate,TBD,JLCPCB TBD,Verify exact part voltage speed slew Ioff and availability
+Link optional,2,Keyed IDC 2x3 2.54mm,TBD,Thonk/Reichelt,IN and THRU; check PULSE cable orientation
+Link optional,1,120 ohm termination and jumper,TBD,TBD,Verify cable impedance
+Link optional,1,74AHCT1G17 candidate,SOT-23-5 candidate,JLCPCB TBD,Verify 3.3V thresholds and unpowered behavior
+Link optional,TBD,Protection bias bypass and series resistors,TBD,TBD,Dimension after interface tests

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="600" viewBox="0 0 90 150">
+<title>MANUAL 8 HP Frontplattenstudie — nicht zur Fertigung</title>
+<rect width="90" height="150" fill="#f3f4f4"/>
+<g transform="translate(5 8)">
+<rect width="40.3" height="128.5" rx=".3" fill="#202327" stroke="#777" stroke-width=".25"/>
+<g fill="#aaa"><circle cx="7.5" cy="3" r="1.6"/><circle cx="32.8" cy="3" r="1.6"/><circle cx="7.5" cy="125.5" r="1.6"/><circle cx="32.8" cy="125.5" r="1.6"/></g>
+<rect x="1.15" y="10.25" width="38" height="30" fill="#2f906c" opacity=".17" stroke="#78bca2" stroke-dasharray="1 1" stroke-width=".4"/>
+<g font-family="sans-serif" fill="#eee" text-anchor="middle">
+<text x="20.15" y="9" font-size="3.3" font-weight="bold">MANUAL</text>
+<text x="10" y="13" font-size="2">OUT A</text><text x="30.3" y="13" font-size="2">OUT B</text>
+<g fill="#bbb"><circle cx="10" cy="18" r="4.3"/><circle cx="30.3" cy="18" r="4.3"/></g>
+<g fill="#111"><circle cx="10" cy="18" r="2"/><circle cx="30.3" cy="18" r="2"/></g>
+<g fill="#62baff"><circle cx="10" cy="25" r="1.2"/><circle cx="30.3" cy="25" r="1.2"/></g>
+<g fill="#aaa"><rect x="4" y="29" width="12" height="4" rx=".5"/><rect x="24.3" y="29" width="12" height="4" rx=".5"/></g>
+<g fill="#444"><rect x="5" y="29.5" width="3" height="3"/><rect x="28.8" y="29.5" width="3" height="3"/></g>
+<text x="10" y="36" font-size="2.1">G T L</text><text x="30.3" y="36" font-size="2.1">G T L</text>
+<g fill="none" stroke="#e0b56c" stroke-width=".35" stroke-dasharray="1 1"><circle cx="20.15" cy="61" r="18"/><circle cx="20.15" cy="99" r="18"/></g>
+<g fill="#1c1d1e" stroke="#777" stroke-width=".3"><circle cx="20.15" cy="61" r="16.5"/><circle cx="20.15" cy="99" r="16.5"/></g>
+<g fill="#347fbc" stroke="#174c78" stroke-width=".5"><circle cx="20.15" cy="61" r="14"/><circle cx="20.15" cy="99" r="14"/></g>
+<text x="20.15" y="63" font-size="5" font-weight="bold">A</text><text x="20.15" y="101" font-size="5" font-weight="bold">B</text>
+</g></g>
+<g font-family="sans-serif" fill="#29343a" font-size="2.6">
+<path d="M5 5H45.3M5 3V7M45.3 3V7" stroke="#666" stroke-width=".3"/><text x="25.15" y="3" text-anchor="middle">40,3 mm</text>
+<path d="M44.3 31H50M43.15 69H50M43.15 107H50" stroke="#666" stroke-width=".3"/>
+<text x="51" y="28">PCB 38 × 30 mm</text><text x="51" y="32">Arbeitsannahme</text>
+<text x="51" y="66">Ø33 Front</text><text x="51" y="70">Ø36 Hülle*</text><text x="51" y="74">y = 61 mm</text>
+<text x="51" y="105">y = 99 mm</text>
+<text x="5" y="143">*Provisorische Maße. Kein Bohrplan.</text>
+<text x="5" y="147">8 HP / 3U — mechanisch ungeprüft</text>
+</g></svg>

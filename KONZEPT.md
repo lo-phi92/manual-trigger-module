@@ -13,7 +13,7 @@ Stand 2026-12-05. **Festgelegt** = besprochene Produktrichtung; **Vorschlag** = 
 | F5 | Vorschlag | Bus meldet entprellte Press-/Release-Ereignisse unabhängig vom lokalen Ausgangsmodus, Schalterstellung und Ausgangszustand. PULSE weist Funktionen zu. Lokale Ausgänge bleiben autonom. |
 | M1 | Vorschlag | 3U, 8 HP Arbeitsziel, schwarzes beschriftetes FR4; bestehende Taster bestimmen die reale Breite. |
 | M2 | Übernommene Präferenz | Zweilagiges PCB, SMD nur auf einer Seite, THT-Bedienelemente panelwärts; zweites PCB nur bei Bedarf. KiCad 10 auf macOS. |
-| E1 | Übernommene Arbeitsbasis | ATmega328PB-AU, 5 V, externer 16-MHz-Quarz, AVR-ISP 1,27 mm für Atmel-ICE. |
+| E1 | MCU festgelegt; Gehäuse Vorschlag | ATmega328PB (Eigentümerentscheidung 2026-12-05), 5 V, externer 16-MHz-Quarz, AVR-ISP 1,27 mm für Atmel-ICE. MU/QFN32 bevorzugter Kompaktkandidat; AU/TQFP32 Rückfalloption. Gehäuse vor CAD nach Pinout-/PCBA-Prüfung bestätigen. |
 | E2 | Übernommenes Schutzziel | Nominal 0/5 V; sichere definierte Zustände bei Boot/Reset, keine Beschädigung bei versehentlicher externer ±12-V-Patchung; Kurzschluss, Ausgang-zu-Ausgang und Power-off/Backfeed prüfen. Exakte Last-/Fehlergrenzen vor Schaltplanfreigabe definieren. |
 | E3 | Vorschlag | PULSE-kompatible RS-485/SYNC-Hardware optional bestückbar, 3,3-V-SYNC nur empfangen; keine Versorgung über Link. |
 | S1 | Übernommene Vorgabe | JLCPCB PCB/PCBA, SMD aus geeignetem Assembly-Katalog, übrige Komponenten Thonk/Reichelt oder Bestand. Verfügbarkeit und Gesamtkosten vor Optik. |

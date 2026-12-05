@@ -19,7 +19,7 @@ Zwei vorhandene Arcade-Taster, je ein GATE/TRIG/LATCH-Wahlschalter und eine 0/5-
 
 - Zwei Arcade-Taster, zwei Ausgänge und je ein mechanischer Wahlschalter: gewählte Produktrichtung.
 - Gate, Trigger, Latch; 8 HP als mechanisches Arbeitsziel, nicht verifiziert.
-- ATmega328PB-AU, 5 V, 16 MHz, Atmel-ICE und JLCPCB als übernommene Arbeitsbasis.
+- ATmega328PB vom Eigentümer bestätigt (2026-12-05); 5 V, externer 16-MHz-Quarz, ISP/Atmel-ICE. Bevorzugter Gehäusekandidat: kompakter ATmega328PB-MU (QFN32, 5 × 5 mm); AU/TQFP32 als Rückfalloption. Gehäuse und Beschaffung vor CAD bestätigen.
 - RS-485/SYNC als spätere Expander-Option, abgestimmt auf PULSE HW-07.
 - Noch kein KiCad-Schaltplan, kein PCB, keine implementierte oder getestete Firmware.
 

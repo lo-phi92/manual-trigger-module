@@ -1,5 +1,6 @@
 Block,Qty,Part / candidate,Package / footprint,JLCPCB / supplier,Status
-MCU,1,ATmega328PB-AU,TQFP32,C132230 (DLM report 2026-12-03),Inherited candidate; recheck assembly
+MCU preferred,1,ATmega328PB-MU,QFN32 5x5mm,C967933 (previous discussion; verify exact listing),MCU family confirmed; package candidate pending footprint and PCBA audit
+MCU alternative,0,ATmega328PB-AU,TQFP32,C132230 (DLM report 2026-12-03),Fallback instead of MU; recheck assembly
 Clock,1,YXC X322516MRB4SI 16 MHz CL18pF,3225-4pin,C70562 (DLM report 2026-12-04),Check manufacturer pinout and load network
 Clock,2,27pF candidate,0603,TBD,Calculate for selected crystal
 Power,1,L78M05CDT,TO-252,TBD,Inherited regulator candidate; thermal and reverse-current check
